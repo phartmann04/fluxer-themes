@@ -5,8 +5,11 @@
  * Dark plum surfaces with muted cherry blossom accents.
  */
 
+/* =========================================
+   CORE SURFACES
+   ========================================= */
+
 :root {
-  /* ===== Core surfaces ===== */
   --background-primary: #19141B;
   --background-secondary: #241B25;
   --background-secondary-alt: #2B202C;
@@ -19,7 +22,7 @@
   --background-header-primary-hover: #352637;
   --background-header-secondary: #302330;
 
-  /* ===== Additional surfaces ===== */
+  /* Additional backgrounds */
   --bg-primary: #19141B;
   --bg-secondary: #241B25;
   --bg-tertiary: #302330;
@@ -31,8 +34,13 @@
   --bg-table-header: #352637;
   --bg-table-row-even: #241B25;
   --bg-table-row-odd: #2B202C;
+}
 
-  /* ===== Interactive states ===== */
+/* =========================================
+   INTERACTIVE SURFACES
+   ========================================= */
+
+:root {
   --background-modifier-hover: #3B2A38;
   --background-modifier-selected: #513649;
   --background-modifier-accent: #8C526F;
@@ -41,15 +49,22 @@
   --surface-interactive-hover-bg: #3B2A38;
   --surface-interactive-selected-bg: #513649;
   --surface-interactive-selected-color: #F0BBD0;
+}
 
-  /* ===== Brand / Sakura ===== */
-  --brand-primary: #D98BAA;
-  --brand-primary-fill: #D98BAA;
-  --brand-primary-foreground: #19141B;
-  --brand-primary-light: #F0BBD0;
-  --brand-primary-light-fill: #F0BBD0;
-  --brand-primary-pressed: #B96D8D;
+/* =========================================
+   BRAND / SAKURA
+   ========================================= */
+
+:root {
+  --brand-primary: #B96D8D;
+  --brand-primary-fill: #FFF0F5;
+  --brand-primary-foreground: #513649;
+
+  --brand-primary-light: #D98BAA;
+  --brand-primary-light-fill: #FFF0F5;
+  --brand-primary-pressed: #8C526F;
   --brand-primary-shade: #8C526F;
+
   --brand-secondary: #8C526F;
   --brand-tint: #513649;
   --brand-tint-border: #8C526F;
@@ -58,70 +73,134 @@
   --accent-primary: #D98BAA;
   --accent-purple: #B77BAE;
   --accent-info: #B77BAE;
+}
 
-  /* ===== Buttons ===== */
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+:root {
+  /* Primary */
   --button-primary-fill: #B96D8D;
   --button-primary-active-fill: #8C526F;
   --button-primary-text: #FFFFFF;
 
+  /* Secondary */
   --button-secondary-fill: #513649;
-  --button-secondary-active-fill: #654157;
-  --button-secondary-active-text: #F0BBD0;
-  --button-secondary-text: #E8DCE5;
+  --button-secondary-active-fill: #795064;
+  --button-secondary-text: #F0E5EC;
+  --button-secondary-active-text: #FFFFFF;
 
-  --button-outline-border: #79516A;
+  /* Outline */
+  --button-outline-border: #795064;
   --button-outline-active-border: #D98BAA;
   --button-outline-active-fill: #513649;
-  --button-outline-text: #E8DCE5;
+  --button-outline-text: #F0E5EC;
 
-  --button-ghost-text: #D8C4D0;
+  /* Ghost */
+  --button-ghost-text: #E8DCE5;
 
-  /* ===== Typography ===== */
+  /* Control buttons */
+  --control-button-normal-bg: #302330;
+  --control-button-normal-text: #E8DCE5;
+  --control-button-hover-bg: #513649;
+  --control-button-hover-text: #F0BBD0;
+  --control-button-active-bg: #795064;
+  --control-button-active-text: #FFFFFF;
+}
+
+/* =========================================
+   TEXT / TYPOGRAPHY
+   ========================================= */
+
+:root {
   --text-primary: #F0E5EC;
   --text-primary-muted: #D8C4D0;
   --text-secondary: #C0AAB9;
   --text-tertiary: #A58D9F;
   --text-tertiary-muted: #806C7C;
   --text-tertiary-secondary: #B49DAC;
+
   --text-chat: #E8DCE5;
   --text-chat-muted: #B49DAC;
+
   --text-link: #E6A4C0;
   --text-selection: #F0BBD0;
 
-  /* ===== Borders ===== */
+  /* Foreground on colored surfaces */
+  --text-on-brand-primary: #FFFFFF;
+  --text-on-brand-primary-light: #30202A;
+  --text-on-brand-tint: #F0E5EC;
+  --text-on-dark: #FFFFFF;
+}
+
+/* =========================================
+   BORDERS / DIVIDERS
+   ========================================= */
+
+:root {
   --border-color: #493547;
   --border-color-hover: #79516A;
   --border-color-focus: #D98BAA;
   --theme-border: #493547;
+}
 
-  /* ===== Inputs / composer ===== */
+/* =========================================
+   INPUTS / COMPOSER / PANELS
+   ========================================= */
+
+:root {
   --composer-surface-color: #302330;
   --form-surface-background: #302330;
+
   --panel-control-bg: #302330;
   --panel-control-border: #493547;
   --panel-control-divider: #493547;
   --panel-control-highlight: #513649;
+}
 
-  /* ===== Mentions ===== */
+/* =========================================
+   MENTIONS
+   ========================================= */
+
+:root {
   --markup-mention-fill: #513649;
   --markup-mention-border: #8C526F;
   --markup-mention-text: #F0BBD0;
+
   --message-mention-bg: #513649;
   --message-mention-bg-hover: #654157;
   --message-mention-color: #F0BBD0;
+}
 
-  /* ===== Scrollbars ===== */
+/* =========================================
+   SCROLLBARS
+   ========================================= */
+
+:root {
   --scrollbar-thumb-bg: #654157;
   --scrollbar-thumb-bg-hover: #8C526F;
   --scrollbar-track-bg: transparent;
+}
 
-  /* ===== Focus ===== */
+/* =========================================
+   FOCUS
+   ========================================= */
+
+:root {
   --focus-primary: #D98BAA;
+}
 
-  /* ===== Status colors ===== */
+/* =========================================
+   STATUS COLORS
+   ========================================= */
+
+:root {
   --status-online: #8EBD9A;
   --status-idle: #D9B77E;
   --status-dnd: #D97983;
   --status-offline: #806C7C;
   --status-danger: #D97983;
+
+  --badge-brand-bg: #8C526F;
 }
