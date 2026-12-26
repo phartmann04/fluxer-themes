@@ -1,0 +1,295 @@
+/*
+ * Eva-01 – The Beast Awakens — Fluxer Theme
+ * Version 0.1
+ * Deep NERV violet, neon green signal accents, and cold dark surfaces.
+ *
+ * Designed for Fluxer's Dark base appearance. All colors are flat CSS colors;
+ * no images, gradients, textures, or animations are used.
+ */
+
+/* =========================================
+   ALERTS & CALLOUTS
+   ========================================= */
+
+:root {
+  --alert-caution-color: #F58A9A;
+  --alert-important-color: #C9A6FF;
+  --alert-note-color: #B49BEC;
+  --alert-tip-color: #8BCB45;
+  --alert-warning-color: #E8C15A;
+}
+
+/* =========================================
+   BORDERS & FOCUS
+   ========================================= */
+
+:root {
+  --border-color: #39334F;
+  --border-color-hover: #9B78E0;
+  --border-color-focus: #B8F05A;
+  --background-modifier-accent-focus: #B8F05A;
+  --focus-primary: #B8F05A;
+  --theme-border: #39334F;
+  --panel-control-border: #39334F;
+  --panel-control-divider: #39334F;
+  --user-area-divider-color: #39334F;
+  --skeleton-chrome-border: 0.0625rem solid rgba(155, 120, 224, 0.35);
+  --skeleton-chrome-border-color: rgba(155, 120, 224, 0.35);
+}
+
+/* =========================================
+   BRAND & ACCENTS
+   ========================================= */
+
+:root {
+  --brand-primary: #7652B8;
+  --brand-primary-fill: #F0EDF7;
+  --brand-primary-foreground: #8BCB45;
+  --brand-primary-light: #9B78E0;
+  --brand-primary-light-fill: #100F18;
+  --brand-primary-pressed: #5A3D91;
+  --brand-primary-shade: #4A3278;
+  --brand-secondary: #6544A3;
+  --brand-tint: #302B49;
+  --brand-tint-border: #8BCB45;
+  --brand-tint-hover: #39334F;
+  --plutonium: #7652B8;
+  --plutonium-hover: #6544A3;
+  --plutonium-icon: #B8F05A;
+  --plutonium-text: #F0EDF7;
+  --accent-primary: #7652B8;
+  --accent-purple: #9B78E0;
+  --accent-info: #9B78E0;
+  --accent-success: #8BCB45;
+  --accent-warning: #E8C15A;
+  --accent-danger: #F58A9A;
+}
+
+/* =========================================
+   BUTTONS & CONTROLS
+   ========================================= */
+
+:root {
+  --button-primary-fill: #7652B8;
+  --button-primary-active-fill: #5A3D91;
+  --button-primary-text: #F0EDF7;
+  --button-secondary-fill: #242238;
+  --button-secondary-active-fill: #302B49;
+  --button-secondary-text: #F0EDF7;
+  --button-secondary-active-text: #F0EDF7;
+  --button-outline-border: 1px solid #9B78E0;
+  --button-outline-active-border: 1px solid #B8F05A;
+  --button-outline-active-fill: rgba(139, 203, 69, 0.18);
+  --button-outline-text: #F0EDF7;
+  --button-ghost-text: #F0EDF7;
+  --button-danger-fill: #A8324B;
+  --button-danger-active-fill: #7F2438;
+  --button-danger-text: #F0EDF7;
+  --button-danger-outline-border: 1px solid #E0667A;
+  --button-danger-outline-active-border: #F58A9A;
+  --button-danger-outline-active-fill: rgba(240, 128, 144, 0.18);
+  --button-danger-outline-text: #F58A9A;
+  --button-inverted-fill: #F0EDF7;
+  --button-inverted-text: #100F18;
+  --control-button-normal-bg: transparent;
+  --control-button-normal-text: #C2BCD5;
+  --control-button-hover-bg: #302B49;
+  --control-button-hover-text: #F0EDF7;
+  --control-button-active-bg: #39334F;
+  --control-button-active-text: #B8F05A;
+  --control-button-danger-hover-bg: rgba(240, 128, 144, 0.16);
+  --control-button-danger-text: #F58A9A;
+}
+
+/* =========================================
+   CODE & ANSI
+   ========================================= */
+
+:root {
+  --code-block-bg: #191827;
+  --code-block-border: #39334F;
+  --code-block-highlight: rgba(139, 203, 69, 0.12);
+  --code-inline-bg: #242238;
+  --code-text: #F0EDF7;
+  --code-muted: #89829F;
+  --text-code: #F0EDF7;
+  --ansi-fg-black: #9A93AF;
+  --ansi-fg-red: #F08A9A;
+  --ansi-fg-green: #8BCB45;
+  --ansi-fg-yellow: #E8C15A;
+  --ansi-fg-blue: #8FB3E8;
+  --ansi-fg-magenta: #B78CE8;
+  --ansi-fg-cyan: #8CCFC9;
+  --ansi-fg-white: #C2BCD5;
+  --ansi-fg-bright-black: #B0AAC4;
+  --ansi-fg-bright-red: #FFA4B1;
+  --ansi-fg-bright-green: #B8F05A;
+  --ansi-fg-bright-yellow: #F5D97A;
+  --ansi-fg-bright-blue: #B0D2F5;
+  --ansi-fg-bright-magenta: #D0A9F2;
+  --ansi-fg-bright-cyan: #A8E8E0;
+  --ansi-fg-bright-white: #F0EDF7;
+  --ansi-bg-black: #100F18;
+  --ansi-bg-red: #5E2230;
+  --ansi-bg-green: #2F4A1E;
+  --ansi-bg-yellow: #4F3F1A;
+  --ansi-bg-blue: #253A5E;
+  --ansi-bg-magenta: #3D2A5A;
+  --ansi-bg-cyan: #21484A;
+  --ansi-bg-white: #C2BCD5;
+  --ansi-bg-bright-black: #302B49;
+  --ansi-bg-bright-red: #7A2E3F;
+  --ansi-bg-bright-green: #3E6325;
+  --ansi-bg-bright-yellow: #6B551F;
+  --ansi-bg-bright-blue: #2F4875;
+  --ansi-bg-bright-magenta: #4E356F;
+  --ansi-bg-bright-cyan: #2A5D61;
+  --ansi-bg-bright-white: #F0EDF7;
+  --ansi-inverse-bg: #B8F05A;
+  --ansi-inverse-text: #100F18;
+}
+
+/* =========================================
+   FORMS & COMPOSER
+   ========================================= */
+
+:root {
+  --background-textarea: #191827;
+  --form-surface-background: #191827;
+}
+
+/* =========================================
+   LAYOUT
+   ========================================= */
+
+:root {
+  --guilds-layout-item-bg: #242238;
+  --guild-list-foreground: #242238;
+}
+
+/* =========================================
+   MARKUP, MENTIONS & SPOILERS
+   ========================================= */
+
+:root {
+  --markup-mention-fill: rgba(155, 120, 224, 0.18);
+  --markup-mention-border: #7652B8;
+  --markup-mention-text: #B8F05A;
+  --markup-everyone-fill: rgba(139, 203, 69, 0.16);
+  --markup-everyone-border: #8BCB45;
+  --markup-everyone-text: #B8F05A;
+  --markup-here-fill: rgba(139, 203, 69, 0.12);
+  --markup-here-border: #8BCB45;
+  --markup-here-text: #8BCB45;
+  --markup-interactive-hover-fill: #39334F;
+  --markup-interactive-hover-text: #F0EDF7;
+  --markup-jump-link-fill: rgba(139, 203, 69, 0.14);
+  --markup-jump-link-hover-fill: rgba(139, 203, 69, 0.22);
+  --markup-jump-link-text: #B8F05A;
+  --spoiler-overlay-color: rgba(16, 15, 24, 0.86);
+  --spoiler-overlay-hover-color: rgba(16, 15, 24, 0.94);
+}
+
+/* =========================================
+   MESSAGES
+   ========================================= */
+
+:root {
+  --message-mention-bg: rgba(139, 203, 69, 0.12);
+  --message-mention-bg-hover: rgba(139, 203, 69, 0.18);
+  --message-mention-color: #8BCB45;
+  --message-reply-bg: rgba(155, 120, 224, 0.12);
+  --message-reply-color: #9B78E0;
+  --message-timestamp-color: #89829F;
+  --message-unknown-warning-color: #E8C15A;
+  --message-preview-card-background: #191827;
+  --message-preview-card-border: #39334F;
+  --message-preview-card-divider: #39334F;
+}
+
+/* =========================================
+   SCROLLING
+   ========================================= */
+
+:root {
+  --scrollbar-thumb-bg: rgba(155, 120, 224, 0.45);
+  --scrollbar-thumb-bg-hover: rgba(155, 120, 224, 0.7);
+  --scrollbar-track-bg: transparent;
+}
+
+/* =========================================
+   STATUS INDICATORS
+   ========================================= */
+
+:root {
+  --status-online: #8BCB45;
+  --status-idle: #E8C15A;
+  --status-dnd: #F07484;
+  --status-offline: #89829F;
+  --status-danger: #B93B56;
+  --status-warning: #E8C15A;
+}
+
+/* =========================================
+   SURFACES & OVERLAYS
+   ========================================= */
+
+:root {
+  --background-primary: #100F18;
+  --background-secondary: #191827;
+  --background-secondary-alt: #242238;
+  --background-secondary-lighter: #191827;
+  --background-tertiary: #242238;
+  --background-channel-header: #191827;
+  --background-header-primary: #242238;
+  --background-header-primary-hover: #302B49;
+  --background-header-secondary: #39334F;
+  --background-modifier-hover: #302B49;
+  --background-modifier-selected: #39334F;
+  --background-modifier-accent: #39334F;
+  --composer-surface-color: #100F18;
+  --bg-primary: #100F18;
+  --bg-secondary: #191827;
+  --bg-tertiary: #242238;
+  --bg-hover: #302B49;
+  --bg-active: #39334F;
+  --bg-blockquote: #191827;
+  --bg-code: #242238;
+  --bg-code-block: #191827;
+  --bg-table-header: #242238;
+  --bg-table-row-even: #191827;
+  --bg-table-row-odd: #100F18;
+  --panel-control-bg: #242238;
+  --panel-control-highlight: rgba(155, 120, 224, 0.08);
+  --guild-badge-surface: #191827;
+  --floating-surface-ring-color: rgba(155, 120, 224, 0.25);
+  --floating-surface-ring-color-strong: rgba(155, 120, 224, 0.45);
+  --surface-interactive-hover-bg: #302B49;
+  --surface-interactive-selected-bg: #39334F;
+  --surface-interactive-selected-color: #B8F05A;
+  --interactive-active: #F0EDF7;
+  --interactive-muted: #89829F;
+  --invite-verified-icon-color: #B8F05A;
+}
+
+/* =========================================
+   TEXT & ICONS
+   ========================================= */
+
+:root {
+  --text-primary: #F0EDF7;
+  --text-primary-muted: #C2BCD5;
+  --text-secondary: #C2BCD5;
+  --text-tertiary: #89829F;
+  --text-tertiary-muted: #9A93AF;
+  --text-tertiary-secondary: #89829F;
+  --text-chat: #F0EDF7;
+  --text-chat-muted: #C2BCD5;
+  --text-link: #9B78E0;
+  --text-warning: #E8C15A;
+  --text-selection: rgba(139, 203, 69, 0.35);
+  --text-on-brand-primary: #F0EDF7;
+  --text-on-brand-primary-light: #100F18;
+  --text-on-brand-tint: #B8F05A;
+  --text-on-dark: #F0EDF7;
+}
