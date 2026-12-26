@@ -1,0 +1,127 @@
+
+/*
+ * Dark Sakura — Fluxer Theme
+ * Version 0.1
+ * Dark plum surfaces with muted cherry blossom accents.
+ */
+
+:root {
+  /* ===== Core surfaces ===== */
+  --background-primary: #19141B;
+  --background-secondary: #241B25;
+  --background-secondary-alt: #2B202C;
+  --background-secondary-lighter: #352637;
+  --background-tertiary: #302330;
+  --background-textarea: #302330;
+
+  --background-channel-header: #241B25;
+  --background-header-primary: #241B25;
+  --background-header-primary-hover: #352637;
+  --background-header-secondary: #302330;
+
+  /* ===== Additional surfaces ===== */
+  --bg-primary: #19141B;
+  --bg-secondary: #241B25;
+  --bg-tertiary: #302330;
+  --bg-hover: #3B2A38;
+  --bg-active: #513649;
+  --bg-code: #241B25;
+  --bg-code-block: #211923;
+  --bg-blockquote: #302330;
+  --bg-table-header: #352637;
+  --bg-table-row-even: #241B25;
+  --bg-table-row-odd: #2B202C;
+
+  /* ===== Interactive states ===== */
+  --background-modifier-hover: #3B2A38;
+  --background-modifier-selected: #513649;
+  --background-modifier-accent: #8C526F;
+  --background-modifier-accent-focus: #A96885;
+
+  --surface-interactive-hover-bg: #3B2A38;
+  --surface-interactive-selected-bg: #513649;
+  --surface-interactive-selected-color: #F0BBD0;
+
+  /* ===== Brand / Sakura ===== */
+  --brand-primary: #D98BAA;
+  --brand-primary-fill: #D98BAA;
+  --brand-primary-foreground: #19141B;
+  --brand-primary-light: #F0BBD0;
+  --brand-primary-light-fill: #F0BBD0;
+  --brand-primary-pressed: #B96D8D;
+  --brand-primary-shade: #8C526F;
+  --brand-secondary: #8C526F;
+  --brand-tint: #513649;
+  --brand-tint-border: #8C526F;
+  --brand-tint-hover: #654157;
+
+  --accent-primary: #D98BAA;
+  --accent-purple: #B77BAE;
+  --accent-info: #B77BAE;
+
+  /* ===== Buttons ===== */
+  --button-primary-fill: #B96D8D;
+  --button-primary-active-fill: #8C526F;
+  --button-primary-text: #FFFFFF;
+
+  --button-secondary-fill: #513649;
+  --button-secondary-active-fill: #654157;
+  --button-secondary-active-text: #F0BBD0;
+  --button-secondary-text: #E8DCE5;
+
+  --button-outline-border: #79516A;
+  --button-outline-active-border: #D98BAA;
+  --button-outline-active-fill: #513649;
+  --button-outline-text: #E8DCE5;
+
+  --button-ghost-text: #D8C4D0;
+
+  /* ===== Typography ===== */
+  --text-primary: #F0E5EC;
+  --text-primary-muted: #D8C4D0;
+  --text-secondary: #C0AAB9;
+  --text-tertiary: #A58D9F;
+  --text-tertiary-muted: #806C7C;
+  --text-tertiary-secondary: #B49DAC;
+  --text-chat: #E8DCE5;
+  --text-chat-muted: #B49DAC;
+  --text-link: #E6A4C0;
+  --text-selection: #F0BBD0;
+
+  /* ===== Borders ===== */
+  --border-color: #493547;
+  --border-color-hover: #79516A;
+  --border-color-focus: #D98BAA;
+  --theme-border: #493547;
+
+  /* ===== Inputs / composer ===== */
+  --composer-surface-color: #302330;
+  --form-surface-background: #302330;
+  --panel-control-bg: #302330;
+  --panel-control-border: #493547;
+  --panel-control-divider: #493547;
+  --panel-control-highlight: #513649;
+
+  /* ===== Mentions ===== */
+  --markup-mention-fill: #513649;
+  --markup-mention-border: #8C526F;
+  --markup-mention-text: #F0BBD0;
+  --message-mention-bg: #513649;
+  --message-mention-bg-hover: #654157;
+  --message-mention-color: #F0BBD0;
+
+  /* ===== Scrollbars ===== */
+  --scrollbar-thumb-bg: #654157;
+  --scrollbar-thumb-bg-hover: #8C526F;
+  --scrollbar-track-bg: transparent;
+
+  /* ===== Focus ===== */
+  --focus-primary: #D98BAA;
+
+  /* ===== Status colors ===== */
+  --status-online: #8EBD9A;
+  --status-idle: #D9B77E;
+  --status-dnd: #D97983;
+  --status-offline: #806C7C;
+  --status-danger: #D97983;
+}
