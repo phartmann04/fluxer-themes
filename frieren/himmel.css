@@ -1,12 +1,12 @@
 /*
  * Himmel: Azure Sovereign — Fluxer Theme
  * Version 0.1
- * Saturated azure, cobalt and midnight-blue surfaces with ice-blue highlights and a restrained soft-gold secondary accent.
+ * Bright azure, cobalt and sky-blue light surfaces with saturated blue accents and ice-blue highlights.
  *
- * Designed for Fluxer's Dark base appearance. All colors are flat CSS
+ * Designed for Fluxer's Light base appearance. All colors are flat CSS
  * colors; no images, gradients, textures, or animations are used.
  * Status, alert, border, overlay and ANSI colors are palette-derived
- * supporting tones; contrast-sensitive mappings use lighter derived tones.
+ * supporting tones; contrast-sensitive mappings are adjusted for legibility.
  */
 
 /* =========================================
@@ -14,11 +14,11 @@
    ========================================= */
 
 :root {
-  --alert-caution-color: #EFB2B4;
-  --alert-important-color: #9DD6E1;
-  --alert-note-color: #74C7D5;
-  --alert-tip-color: #7CC7A2;
-  --alert-warning-color: #E0BC6E;
+  --alert-caution-color: #733C48;
+  --alert-important-color: #225180;
+  --alert-note-color: #2463A0;
+  --alert-tip-color: #2C6C56;
+  --alert-warning-color: #7D5C1F;
 }
 
 /* =========================================
@@ -26,17 +26,17 @@
    ========================================= */
 
 :root {
-  --border-color: #31517A;
-  --border-color-hover: #428DD0;
-  --border-color-focus: #428DD0;
-  --background-modifier-accent-focus: #428DD0;
-  --focus-primary: #428DD0;
-  --theme-border: #31517A;
-  --panel-control-border: #31517A;
-  --panel-control-divider: #31517A;
-  --user-area-divider-color: #31517A;
-  --skeleton-chrome-border: 0.0625rem solid rgba(66, 141, 208, 0.35);
-  --skeleton-chrome-border-color: rgba(66, 141, 208, 0.35);
+  --border-color: #C9D9E9;
+  --border-color-hover: #205C92;
+  --border-color-focus: #205C92;
+  --background-modifier-accent-focus: #205C92;
+  --focus-primary: #205C92;
+  --theme-border: #C9D9E9;
+  --panel-control-border: #C9D9E9;
+  --panel-control-divider: #C9D9E9;
+  --user-area-divider-color: #C9D9E9;
+  --skeleton-chrome-border: 0.0625rem solid rgba(32, 92, 146, 0.35);
+  --skeleton-chrome-border-color: rgba(32, 92, 146, 0.35);
 }
 
 /* =========================================
@@ -44,27 +44,27 @@
    ========================================= */
 
 :root {
-  --brand-primary: #428DD0;
-  --brand-primary-fill: #0D2032;
-  --brand-primary-foreground: #428DD0;
-  --brand-primary-light: #79B9ED;
-  --brand-primary-light-fill: #0D2032;
-  --brand-primary-pressed: #3478B8;
-  --brand-primary-shade: #3478B8;
-  --brand-secondary: #5CA7E5;
-  --brand-tint: #203F60;
-  --brand-tint-border: #428DD0;
-  --brand-tint-hover: #3B6394;
-  --plutonium: #428DD0;
-  --plutonium-hover: #5CA7E5;
-  --plutonium-icon: #E1CA96;
-  --plutonium-text: #0D2032;
-  --accent-primary: #428DD0;
-  --accent-purple: #79B9ED;
-  --accent-info: #74C7D5;
-  --accent-success: #7CC7A2;
-  --accent-warning: #E0BC6E;
-  --accent-danger: #F29090;
+  --brand-primary: #317ABB;
+  --brand-primary-fill: #FFFFFF;
+  --brand-primary-foreground: #1D5183;
+  --brand-primary-light: #1D5183;
+  --brand-primary-light-fill: #FFFFFF;
+  --brand-primary-pressed: #205C92;
+  --brand-primary-shade: #205C92;
+  --brand-secondary: #286DAA;
+  --brand-tint: #D4E7F8;
+  --brand-tint-border: #317ABB;
+  --brand-tint-hover: #91C9F0;
+  --plutonium: #317ABB;
+  --plutonium-hover: #286DAA;
+  --plutonium-icon: #317ABB;
+  --plutonium-text: #FFFFFF;
+  --accent-primary: #317ABB;
+  --accent-purple: #1D5183;
+  --accent-info: #2463A0;
+  --accent-success: #2C6C56;
+  --accent-warning: #7D5C1F;
+  --accent-danger: #A24249;
 }
 
 /* =========================================
@@ -72,35 +72,35 @@
    ========================================= */
 
 :root {
-  --button-primary-fill: #428DD0;
-  --button-primary-active-fill: #3478B8;
-  --button-primary-text: #0D2032;
-  --button-secondary-fill: #263D5D;
-  --button-secondary-active-fill: #4776AC;
-  --button-secondary-text: #E9F1F8;
-  --button-secondary-active-text: #E9F1F8;
-  --button-outline-border: 1px solid #428DD0;
-  --button-outline-active-border: 1px solid #5CA7E5;
-  --button-outline-active-fill: rgba(66, 141, 208, 0.18);
-  --button-outline-text: #E9F1F8;
-  --button-ghost-text: #E9F1F8;
-  --button-danger-fill: #F29090;
-  --button-danger-active-fill: #EFB2B4;
-  --button-danger-text: #0D2032;
-  --button-danger-outline-border: 1px solid #F29090;
-  --button-danger-outline-active-border: 1px solid #EFB2B4;
-  --button-danger-outline-active-fill: rgba(242, 144, 144, 0.18);
-  --button-danger-outline-text: #EFB2B4;
-  --button-inverted-fill: #E9F1F8;
-  --button-inverted-text: #101A2B;
+  --button-primary-fill: #317ABB;
+  --button-primary-active-fill: #205C92;
+  --button-primary-text: #FFFFFF;
+  --button-secondary-fill: #D1E1F2;
+  --button-secondary-active-fill: #91B8DF;
+  --button-secondary-text: #1D3046;
+  --button-secondary-active-text: #1D3046;
+  --button-outline-border: 1px solid #317ABB;
+  --button-outline-active-border: 1px solid #286DAA;
+  --button-outline-active-fill: rgba(49, 122, 187, 0.18);
+  --button-outline-text: #1D3046;
+  --button-ghost-text: #1D3046;
+  --button-danger-fill: #A24249;
+  --button-danger-active-fill: #733C48;
+  --button-danger-text: #FFFFFF;
+  --button-danger-outline-border: 1px solid #A24249;
+  --button-danger-outline-active-border: 1px solid #733C48;
+  --button-danger-outline-active-fill: rgba(162, 66, 73, 0.18);
+  --button-danger-outline-text: #733C48;
+  --button-inverted-fill: #1D3046;
+  --button-inverted-text: #F1F6FC;
   --control-button-normal-bg: transparent;
-  --control-button-normal-text: #B9CDE0;
-  --control-button-hover-bg: #3B6394;
-  --control-button-hover-text: #E9F1F8;
-  --control-button-active-bg: #4776AC;
-  --control-button-active-text: #E9F1F8;
-  --control-button-danger-hover-bg: rgba(242, 144, 144, 0.16);
-  --control-button-danger-text: #EFB2B4;
+  --control-button-normal-text: #3B536D;
+  --control-button-hover-bg: #A9C9E8;
+  --control-button-hover-text: #1D3046;
+  --control-button-active-bg: #91B8DF;
+  --control-button-active-text: #1D3046;
+  --control-button-danger-hover-bg: rgba(162, 66, 73, 0.16);
+  --control-button-danger-text: #733C48;
 }
 
 /* =========================================
@@ -108,47 +108,47 @@
    ========================================= */
 
 :root {
-  --code-block-bg: #263D5D;
-  --code-block-border: #31517A;
-  --code-block-highlight: rgba(66, 141, 208, 0.12);
-  --code-inline-bg: #263D5D;
-  --code-text: #E9F1F8;
-  --code-muted: #90A9C0;
-  --text-code: #E9F1F8;
-  --ansi-fg-black: #90A9C0;
-  --ansi-fg-red: #F29090;
-  --ansi-fg-green: #7CC7A2;
-  --ansi-fg-yellow: #E0BC6E;
-  --ansi-fg-blue: #79B9ED;
-  --ansi-fg-magenta: #C3A6E6;
-  --ansi-fg-cyan: #74C7D5;
-  --ansi-fg-white: #B9CDE0;
-  --ansi-fg-bright-black: #A8C0D5;
-  --ansi-fg-bright-red: #F7B0B0;
-  --ansi-fg-bright-green: #A8DEC3;
-  --ansi-fg-bright-yellow: #EFD396;
-  --ansi-fg-bright-blue: #A8D3F4;
-  --ansi-fg-bright-magenta: #DDC4F2;
-  --ansi-fg-bright-cyan: #A6E3EC;
-  --ansi-fg-bright-white: #E9F1F8;
-  --ansi-bg-black: #101A2B;
-  --ansi-bg-red: #63566C;
-  --ansi-bg-green: #406672;
-  --ansi-bg-yellow: #5E6362;
-  --ansi-bg-blue: #3F6288;
-  --ansi-bg-magenta: #555C86;
-  --ansi-bg-cyan: #3D6681;
-  --ansi-bg-white: #B9CDE0;
-  --ansi-bg-bright-black: #1D2F49;
-  --ansi-bg-bright-red: #7E6D80;
-  --ansi-bg-bright-green: #5D8188;
-  --ansi-bg-bright-yellow: #7A7C75;
-  --ansi-bg-bright-blue: #5D7C9C;
-  --ansi-bg-bright-magenta: #73769C;
-  --ansi-bg-bright-cyan: #5C8399;
-  --ansi-bg-bright-white: #E9F1F8;
-  --ansi-inverse-bg: #79B9ED;
-  --ansi-inverse-text: #0D2032;
+  --code-block-bg: #D1E1F2;
+  --code-block-border: #C9D9E9;
+  --code-block-highlight: rgba(49, 122, 187, 0.12);
+  --code-inline-bg: #D1E1F2;
+  --code-text: #1D3046;
+  --code-muted: #4E637B;
+  --text-code: #1D3046;
+  --ansi-fg-black: #4E637B;
+  --ansi-fg-red: #A24249;
+  --ansi-fg-green: #2C6C56;
+  --ansi-fg-yellow: #7D5C1F;
+  --ansi-fg-blue: #2463A0;
+  --ansi-fg-magenta: #6A4E8A;
+  --ansi-fg-cyan: #1F6475;
+  --ansi-fg-white: #435D78;
+  --ansi-fg-bright-black: #3B536D;
+  --ansi-fg-bright-red: #873E48;
+  --ansi-fg-bright-green: #296053;
+  --ansi-fg-bright-yellow: #6A5327;
+  --ansi-fg-bright-blue: #1E5C82;
+  --ansi-fg-bright-magenta: #5B487C;
+  --ansi-fg-bright-cyan: #1F5A6C;
+  --ansi-fg-bright-white: #1D3046;
+  --ansi-bg-black: #1D3046;
+  --ansi-bg-red: #E3D6DC;
+  --ansi-bg-green: #CEDDDE;
+  --ansi-bg-yellow: #DCDAD4;
+  --ansi-bg-blue: #CCDCEB;
+  --ansi-bg-magenta: #D9D8E7;
+  --ansi-bg-cyan: #CBDCE4;
+  --ansi-bg-white: #F1F6FC;
+  --ansi-bg-bright-black: #435D78;
+  --ansi-bg-bright-red: #D3C2CA;
+  --ansi-bg-bright-green: #B9CCCD;
+  --ansi-bg-bright-yellow: #CBC8C0;
+  --ansi-bg-bright-blue: #B6CBDA;
+  --ansi-bg-bright-magenta: #C7C5D8;
+  --ansi-bg-bright-cyan: #B6CAD4;
+  --ansi-bg-bright-white: #F1F6FC;
+  --ansi-inverse-bg: #205C92;
+  --ansi-inverse-text: #FFFFFF;
 }
 
 /* =========================================
@@ -156,8 +156,8 @@
    ========================================= */
 
 :root {
-  --background-textarea: #263D5D;
-  --form-surface-background: #263D5D;
+  --background-textarea: #D1E1F2;
+  --form-surface-background: #D1E1F2;
 }
 
 /* =========================================
@@ -165,8 +165,8 @@
    ========================================= */
 
 :root {
-  --guilds-layout-item-bg: #1D2F49;
-  --guild-list-foreground: #263D5D;
+  --guilds-layout-item-bg: #DCE8F5;
+  --guild-list-foreground: #D1E1F2;
 }
 
 /* =========================================
@@ -174,22 +174,22 @@
    ========================================= */
 
 :root {
-  --markup-mention-fill: #203F60;
-  --markup-mention-border: #428DD0;
-  --markup-mention-text: #B0D9F5;
-  --markup-everyone-fill: #203F60;
-  --markup-everyone-border: #79B9ED;
-  --markup-everyone-text: #B0D9F5;
-  --markup-here-fill: #203F60;
-  --markup-here-border: #5CA7E5;
-  --markup-here-text: #B0D9F5;
-  --markup-interactive-hover-fill: #3B6394;
-  --markup-interactive-hover-text: #E9F1F8;
-  --markup-jump-link-fill: #203F60;
-  --markup-jump-link-hover-fill: #284A70;
-  --markup-jump-link-text: #C5E4F7;
-  --spoiler-overlay-color: rgba(16, 26, 43, 0.84);
-  --spoiler-overlay-hover-color: rgba(16, 26, 43, 0.94);
+  --markup-mention-fill: #D4E7F8;
+  --markup-mention-border: #317ABB;
+  --markup-mention-text: #1D5183;
+  --markup-everyone-fill: #D4E7F8;
+  --markup-everyone-border: #205B91;
+  --markup-everyone-text: #1D5183;
+  --markup-here-fill: #D4E7F8;
+  --markup-here-border: #286DAA;
+  --markup-here-text: #1D5183;
+  --markup-interactive-hover-fill: #A9C9E8;
+  --markup-interactive-hover-text: #1D3046;
+  --markup-jump-link-fill: #D4E7F8;
+  --markup-jump-link-hover-fill: #C7DEF3;
+  --markup-jump-link-text: #1D5183;
+  --spoiler-overlay-color: rgba(241, 246, 252, 0.84);
+  --spoiler-overlay-hover-color: rgba(241, 246, 252, 0.94);
 }
 
 /* =========================================
@@ -197,16 +197,16 @@
    ========================================= */
 
 :root {
-  --message-mention-bg: #203F60;
-  --message-mention-bg-hover: #3B6394;
-  --message-mention-color: #428DD0;
-  --message-reply-bg: #1D2F49;
-  --message-reply-color: #79B9ED;
-  --message-timestamp-color: #D2E0EC;
-  --message-unknown-warning-color: #E0BC6E;
-  --message-preview-card-background: #263D5D;
-  --message-preview-card-border: #31517A;
-  --message-preview-card-divider: #31517A;
+  --message-mention-bg: #D4E7F8;
+  --message-mention-bg-hover: #A9C9E8;
+  --message-mention-color: #317ABB;
+  --message-reply-bg: #DCE8F5;
+  --message-reply-color: #1D5183;
+  --message-timestamp-color: #3B536D;
+  --message-unknown-warning-color: #7D5C1F;
+  --message-preview-card-background: #D1E1F2;
+  --message-preview-card-border: #C9D9E9;
+  --message-preview-card-divider: #C9D9E9;
 }
 
 /* =========================================
@@ -214,8 +214,8 @@
    ========================================= */
 
 :root {
-  --scrollbar-thumb-bg: #4776AC;
-  --scrollbar-thumb-bg-hover: #428DD0;
+  --scrollbar-thumb-bg: #317ABB;
+  --scrollbar-thumb-bg-hover: #286DAA;
   --scrollbar-track-bg: transparent;
 }
 
@@ -224,12 +224,12 @@
    ========================================= */
 
 :root {
-  --status-online: #7CC7A2;
-  --status-idle: #E0BC6E;
-  --status-dnd: #F29090;
-  --status-offline: #849EB7;
-  --status-danger: #F29090;
-  --status-warning: #E0BC6E;
+  --status-online: #2C6C56;
+  --status-idle: #7D5C1F;
+  --status-dnd: #A24249;
+  --status-offline: #4E637B;
+  --status-danger: #A24249;
+  --status-warning: #7D5C1F;
 }
 
 /* =========================================
@@ -237,41 +237,41 @@
    ========================================= */
 
 :root {
-  --background-primary: #101A2B;
-  --background-secondary: #16243A;
-  --background-secondary-alt: #1D2F49;
-  --background-secondary-lighter: #263D5D;
-  --background-tertiary: #1D2F49;
-  --background-channel-header: #16243A;
-  --background-header-primary: #16243A;
-  --background-header-primary-hover: #3B6394;
-  --background-header-secondary: #1D2F49;
-  --background-modifier-hover: #3B6394;
-  --background-modifier-selected: #203F60;
-  --background-modifier-accent: #31517A;
-  --composer-surface-color: #101A2B;
-  --bg-primary: #101A2B;
-  --bg-secondary: #16243A;
-  --bg-tertiary: #1D2F49;
-  --bg-hover: #3B6394;
-  --bg-active: #4776AC;
-  --bg-blockquote: #1D2F49;
-  --bg-code: #263D5D;
-  --bg-code-block: #263D5D;
-  --bg-table-header: #263D5D;
-  --bg-table-row-even: #1D2F49;
-  --bg-table-row-odd: #101A2B;
-  --panel-control-bg: #263D5D;
-  --panel-control-highlight: rgba(176, 217, 245, 0.06);
-  --guild-badge-surface: #16243A;
-  --floating-surface-ring-color: rgba(66, 141, 208, 0.26);
-  --floating-surface-ring-color-strong: rgba(66, 141, 208, 0.46);
-  --surface-interactive-hover-bg: #3B6394;
-  --surface-interactive-selected-bg: #203F60;
-  --surface-interactive-selected-color: #B0D9F5;
-  --interactive-active: #E9F1F8;
-  --interactive-muted: #586F88;
-  --invite-verified-icon-color: #91C9F0;
+  --background-primary: #F1F6FC;
+  --background-secondary: #E5EEF8;
+  --background-secondary-alt: #DCE8F5;
+  --background-secondary-lighter: #D1E1F2;
+  --background-tertiary: #DCE8F5;
+  --background-channel-header: #E5EEF8;
+  --background-header-primary: #E5EEF8;
+  --background-header-primary-hover: #A9C9E8;
+  --background-header-secondary: #DCE8F5;
+  --background-modifier-hover: #A9C9E8;
+  --background-modifier-selected: #D4E7F8;
+  --background-modifier-accent: #BED5EC;
+  --composer-surface-color: #F1F6FC;
+  --bg-primary: #F1F6FC;
+  --bg-secondary: #E5EEF8;
+  --bg-tertiary: #DCE8F5;
+  --bg-hover: #A9C9E8;
+  --bg-active: #91B8DF;
+  --bg-blockquote: #DCE8F5;
+  --bg-code: #D1E1F2;
+  --bg-code-block: #D1E1F2;
+  --bg-table-header: #D1E1F2;
+  --bg-table-row-even: #DCE8F5;
+  --bg-table-row-odd: #F1F6FC;
+  --panel-control-bg: #D1E1F2;
+  --panel-control-highlight: rgba(241, 246, 252, 0.72);
+  --guild-badge-surface: #E5EEF8;
+  --floating-surface-ring-color: rgba(49, 122, 187, 0.26);
+  --floating-surface-ring-color-strong: rgba(49, 122, 187, 0.46);
+  --surface-interactive-hover-bg: #A9C9E8;
+  --surface-interactive-selected-bg: #D4E7F8;
+  --surface-interactive-selected-color: #1D5183;
+  --interactive-active: #1D3046;
+  --interactive-muted: #A0B1C3;
+  --invite-verified-icon-color: #1D5183;
 }
 
 /* =========================================
@@ -279,19 +279,19 @@
    ========================================= */
 
 :root {
-  --text-primary: #E9F1F8;
-  --text-primary-muted: #B9CDE0;
-  --text-secondary: #B9CDE0;
-  --text-tertiary: #90A9C0;
-  --text-tertiary-muted: #90A9C0;
-  --text-tertiary-secondary: #90A9C0;
-  --text-chat: #E9F1F8;
-  --text-chat-muted: #B9CDE0;
-  --text-link: #C5E4F7;
-  --text-warning: #E0BC6E;
-  --text-selection: rgba(66, 141, 208, 0.34);
-  --text-on-brand-primary: #0D2032;
-  --text-on-brand-primary-light: #0D2032;
-  --text-on-brand-tint: #B0D9F5;
-  --text-on-dark: #E9F1F8;
+  --text-primary: #1D3046;
+  --text-primary-muted: #3B536D;
+  --text-secondary: #3B536D;
+  --text-tertiary: #4E637B;
+  --text-tertiary-muted: #4E637B;
+  --text-tertiary-secondary: #4E637B;
+  --text-chat: #1D3046;
+  --text-chat-muted: #3B536D;
+  --text-link: #1D5183;
+  --text-warning: #7D5C1F;
+  --text-selection: rgba(49, 122, 187, 0.28);
+  --text-on-brand-primary: #FFFFFF;
+  --text-on-brand-primary-light: #FFFFFF;
+  --text-on-brand-tint: #1D5183;
+  --text-on-dark: #C5E4F7;
 }

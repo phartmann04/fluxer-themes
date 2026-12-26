@@ -1,12 +1,12 @@
 /*
  * Frieren: Silver Reverie — Fluxer Theme
  * Version 0.1
- * Silver, pearl white and cool grey surfaces with restrained champagne-gold accents.
+ * Silver, pearl white and cool grey light surfaces with restrained champagne-gold accents.
  *
- * Designed for Fluxer's Dark base appearance. All colors are flat CSS
+ * Designed for Fluxer's Light base appearance. All colors are flat CSS
  * colors; no images, gradients, textures, or animations are used.
  * Status, alert, border, overlay and ANSI colors are palette-derived
- * supporting tones; contrast-sensitive mappings use lighter derived tones.
+ * supporting tones; contrast-sensitive mappings are adjusted for legibility.
  */
 
 /* =========================================
@@ -14,11 +14,11 @@
    ========================================= */
 
 :root {
-  --alert-caution-color: #E7B2B4;
-  --alert-important-color: #ADCFDB;
-  --alert-note-color: #8BBFD3;
-  --alert-tip-color: #9BC4A8;
-  --alert-warning-color: #DDB878;
+  --alert-caution-color: #703E43;
+  --alert-important-color: #34515F;
+  --alert-note-color: #3A6578;
+  --alert-tip-color: #3B6951;
+  --alert-warning-color: #7A5A2A;
 }
 
 /* =========================================
@@ -26,17 +26,17 @@
    ========================================= */
 
 :root {
-  --border-color: #41474E;
-  --border-color-hover: #C5B58C;
-  --border-color-focus: #C5B58C;
-  --background-modifier-accent-focus: #C5B58C;
-  --focus-primary: #C5B58C;
-  --theme-border: #41474E;
-  --panel-control-border: #41474E;
-  --panel-control-divider: #41474E;
-  --user-area-divider-color: #41474E;
-  --skeleton-chrome-border: 0.0625rem solid rgba(197, 181, 140, 0.35);
-  --skeleton-chrome-border-color: rgba(197, 181, 140, 0.35);
+  --border-color: #D4D8D8;
+  --border-color-hover: #78633C;
+  --border-color-focus: #78633C;
+  --background-modifier-accent-focus: #78633C;
+  --focus-primary: #78633C;
+  --theme-border: #D4D8D8;
+  --panel-control-border: #D4D8D8;
+  --panel-control-divider: #D4D8D8;
+  --user-area-divider-color: #D4D8D8;
+  --skeleton-chrome-border: 0.0625rem solid rgba(120, 99, 60, 0.35);
+  --skeleton-chrome-border-color: rgba(120, 99, 60, 0.35);
 }
 
 /* =========================================
@@ -44,27 +44,27 @@
    ========================================= */
 
 :root {
-  --brand-primary: #C5B58C;
-  --brand-primary-fill: #27251F;
-  --brand-primary-foreground: #C5B58C;
-  --brand-primary-light: #E3D6B8;
-  --brand-primary-light-fill: #27251F;
-  --brand-primary-pressed: #AD9A70;
-  --brand-primary-shade: #AD9A70;
-  --brand-secondary: #D8C79D;
-  --brand-tint: #403C32;
-  --brand-tint-border: #C5B58C;
-  --brand-tint-hover: #50575E;
-  --plutonium: #C5B58C;
-  --plutonium-hover: #D8C79D;
-  --plutonium-icon: #F0E9D9;
-  --plutonium-text: #27251F;
-  --accent-primary: #C5B58C;
-  --accent-purple: #E3D6B8;
-  --accent-info: #8BBFD3;
-  --accent-success: #9BC4A8;
-  --accent-warning: #DDB878;
-  --accent-danger: #E49397;
+  --brand-primary: #8B7345;
+  --brand-primary-fill: #FFFFFF;
+  --brand-primary-foreground: #5E5037;
+  --brand-primary-light: #5E5037;
+  --brand-primary-light-fill: #FFFFFF;
+  --brand-primary-pressed: #78633C;
+  --brand-primary-shade: #78633C;
+  --brand-secondary: #856C3D;
+  --brand-tint: #EDE5D2;
+  --brand-tint-border: #8B7345;
+  --brand-tint-hover: #E3D6B8;
+  --plutonium: #8B7345;
+  --plutonium-hover: #856C3D;
+  --plutonium-icon: #8B7345;
+  --plutonium-text: #FFFFFF;
+  --accent-primary: #8B7345;
+  --accent-purple: #5E5037;
+  --accent-info: #3A6578;
+  --accent-success: #3B6951;
+  --accent-warning: #7A5A2A;
+  --accent-danger: #97474D;
 }
 
 /* =========================================
@@ -72,35 +72,35 @@
    ========================================= */
 
 :root {
-  --button-primary-fill: #C5B58C;
-  --button-primary-active-fill: #AD9A70;
-  --button-primary-text: #27251F;
-  --button-secondary-fill: #32373D;
-  --button-secondary-active-fill: #606970;
-  --button-secondary-text: #ECEDEB;
-  --button-secondary-active-text: #ECEDEB;
-  --button-outline-border: 1px solid #C5B58C;
-  --button-outline-active-border: 1px solid #D8C79D;
-  --button-outline-active-fill: rgba(197, 181, 140, 0.18);
-  --button-outline-text: #ECEDEB;
-  --button-ghost-text: #ECEDEB;
-  --button-danger-fill: #E49397;
-  --button-danger-active-fill: #E7B2B4;
-  --button-danger-text: #27251F;
-  --button-danger-outline-border: 1px solid #E49397;
-  --button-danger-outline-active-border: 1px solid #E7B2B4;
-  --button-danger-outline-active-fill: rgba(228, 147, 151, 0.18);
-  --button-danger-outline-text: #E7B2B4;
-  --button-inverted-fill: #E7E9E8;
-  --button-inverted-text: #17191C;
+  --button-primary-fill: #8B7345;
+  --button-primary-active-fill: #78633C;
+  --button-primary-text: #FFFFFF;
+  --button-secondary-fill: #D9DDDF;
+  --button-secondary-active-fill: #B4BEC3;
+  --button-secondary-text: #292D30;
+  --button-secondary-active-text: #292D30;
+  --button-outline-border: 1px solid #8B7345;
+  --button-outline-active-border: 1px solid #856C3D;
+  --button-outline-active-fill: rgba(139, 115, 69, 0.18);
+  --button-outline-text: #292D30;
+  --button-ghost-text: #292D30;
+  --button-danger-fill: #97474D;
+  --button-danger-active-fill: #703E43;
+  --button-danger-text: #FFFFFF;
+  --button-danger-outline-border: 1px solid #97474D;
+  --button-danger-outline-active-border: 1px solid #703E43;
+  --button-danger-outline-active-fill: rgba(151, 71, 77, 0.18);
+  --button-danger-outline-text: #703E43;
+  --button-inverted-fill: #292D30;
+  --button-inverted-text: #F5F5F2;
   --control-button-normal-bg: transparent;
-  --control-button-normal-text: #C4C8C9;
-  --control-button-hover-bg: #50575E;
-  --control-button-hover-text: #ECEDEB;
-  --control-button-active-bg: #606970;
-  --control-button-active-text: #ECEDEB;
-  --control-button-danger-hover-bg: rgba(228, 147, 151, 0.16);
-  --control-button-danger-text: #E7B2B4;
+  --control-button-normal-text: #4C5457;
+  --control-button-hover-bg: #C2C9CD;
+  --control-button-hover-text: #292D30;
+  --control-button-active-bg: #B4BEC3;
+  --control-button-active-text: #292D30;
+  --control-button-danger-hover-bg: rgba(151, 71, 77, 0.16);
+  --control-button-danger-text: #703E43;
 }
 
 /* =========================================
@@ -108,47 +108,47 @@
    ========================================= */
 
 :root {
-  --code-block-bg: #32373D;
-  --code-block-border: #41474E;
-  --code-block-highlight: rgba(197, 181, 140, 0.12);
-  --code-inline-bg: #32373D;
-  --code-text: #ECEDEB;
-  --code-muted: #99A0A4;
-  --text-code: #ECEDEB;
-  --ansi-fg-black: #99A0A4;
-  --ansi-fg-red: #E49397;
-  --ansi-fg-green: #9BC4A8;
-  --ansi-fg-yellow: #DDB878;
-  --ansi-fg-blue: #8BBFD3;
-  --ansi-fg-magenta: #CDA8D6;
-  --ansi-fg-cyan: #8ACFC7;
-  --ansi-fg-white: #C4C8C9;
-  --ansi-fg-bright-black: #BFC5CA;
-  --ansi-fg-bright-red: #F0B3B5;
-  --ansi-fg-bright-green: #B8DAC3;
-  --ansi-fg-bright-yellow: #EDD1A0;
-  --ansi-fg-bright-blue: #B0D8E4;
-  --ansi-fg-bright-magenta: #DFC7E6;
-  --ansi-fg-bright-cyan: #B3E2DC;
-  --ansi-fg-bright-white: #ECEDEB;
-  --ansi-bg-black: #17191C;
-  --ansi-bg-red: #675358;
-  --ansi-bg-green: #52615D;
-  --ansi-bg-yellow: #655E4F;
-  --ansi-bg-blue: #4D606A;
-  --ansi-bg-magenta: #60596B;
-  --ansi-bg-cyan: #4C6566;
-  --ansi-bg-white: #C4C8C9;
-  --ansi-bg-bright-black: #282C31;
-  --ansi-bg-bright-red: #826B6F;
-  --ansi-bg-bright-green: #6A7B75;
-  --ansi-bg-bright-yellow: #817867;
-  --ansi-bg-bright-blue: #677B83;
-  --ansi-bg-bright-magenta: #7B7384;
-  --ansi-bg-bright-cyan: #687F80;
-  --ansi-bg-bright-white: #ECEDEB;
-  --ansi-inverse-bg: #E3D6B8;
-  --ansi-inverse-text: #27251F;
+  --code-block-bg: #D9DDDF;
+  --code-block-border: #D4D8D8;
+  --code-block-highlight: rgba(139, 115, 69, 0.12);
+  --code-inline-bg: #D9DDDF;
+  --code-text: #292D30;
+  --code-muted: #5B6164;
+  --text-code: #292D30;
+  --ansi-fg-black: #5B6164;
+  --ansi-fg-red: #97474D;
+  --ansi-fg-green: #3B6951;
+  --ansi-fg-yellow: #7A5A2A;
+  --ansi-fg-blue: #3A6578;
+  --ansi-fg-magenta: #6D4E7A;
+  --ansi-fg-cyan: #2C6470;
+  --ansi-fg-white: #555D61;
+  --ansi-fg-bright-black: #4C5457;
+  --ansi-fg-bright-red: #814247;
+  --ansi-fg-bright-green: #375D4A;
+  --ansi-fg-bright-yellow: #6A512B;
+  --ansi-fg-bright-blue: #375A6A;
+  --ansi-fg-bright-magenta: #5F476B;
+  --ansi-fg-bright-cyan: #2B5963;
+  --ansi-fg-bright-white: #292D30;
+  --ansi-bg-black: #292D30;
+  --ansi-bg-red: #E4D6D4;
+  --ansi-bg-green: #D4DCD5;
+  --ansi-bg-yellow: #DFD9CE;
+  --ansi-bg-blue: #D3DBDC;
+  --ansi-bg-magenta: #DDD7DC;
+  --ansi-bg-cyan: #D1DBDB;
+  --ansi-bg-white: #F5F5F2;
+  --ansi-bg-bright-black: #555D61;
+  --ansi-bg-bright-red: #D5C3C2;
+  --ansi-bg-bright-green: #C0CAC3;
+  --ansi-bg-bright-yellow: #CEC7BA;
+  --ansi-bg-bright-blue: #C0CACC;
+  --ansi-bg-bright-magenta: #CBC4CC;
+  --ansi-bg-bright-cyan: #BCC9CA;
+  --ansi-bg-bright-white: #F4F4F0;
+  --ansi-inverse-bg: #78633C;
+  --ansi-inverse-text: #FFFFFF;
 }
 
 /* =========================================
@@ -156,8 +156,8 @@
    ========================================= */
 
 :root {
-  --background-textarea: #32373D;
-  --form-surface-background: #32373D;
+  --background-textarea: #D9DDDF;
+  --form-surface-background: #D9DDDF;
 }
 
 /* =========================================
@@ -165,8 +165,8 @@
    ========================================= */
 
 :root {
-  --guilds-layout-item-bg: #282C31;
-  --guild-list-foreground: #32373D;
+  --guilds-layout-item-bg: #E3E5E4;
+  --guild-list-foreground: #D9DDDF;
 }
 
 /* =========================================
@@ -174,22 +174,22 @@
    ========================================= */
 
 :root {
-  --markup-mention-fill: #403C32;
-  --markup-mention-border: #C5B58C;
-  --markup-mention-text: #F0E9D9;
-  --markup-everyone-fill: #403C32;
-  --markup-everyone-border: #E3D6B8;
-  --markup-everyone-text: #F0E9D9;
-  --markup-here-fill: #403C32;
-  --markup-here-border: #D8C79D;
-  --markup-here-text: #F0E9D9;
-  --markup-interactive-hover-fill: #50575E;
-  --markup-interactive-hover-text: #ECEDEB;
-  --markup-jump-link-fill: #403C32;
-  --markup-jump-link-hover-fill: #45443F;
-  --markup-jump-link-text: #E3D6B8;
-  --spoiler-overlay-color: rgba(23, 25, 28, 0.84);
-  --spoiler-overlay-hover-color: rgba(23, 25, 28, 0.94);
+  --markup-mention-fill: #EDE5D2;
+  --markup-mention-border: #8B7345;
+  --markup-mention-text: #5E5037;
+  --markup-everyone-fill: #EDE5D2;
+  --markup-everyone-border: #927743;
+  --markup-everyone-text: #5E5037;
+  --markup-here-fill: #EDE5D2;
+  --markup-here-border: #856C3D;
+  --markup-here-text: #5E5037;
+  --markup-interactive-hover-fill: #C2C9CD;
+  --markup-interactive-hover-text: #292D30;
+  --markup-jump-link-fill: #EDE5D2;
+  --markup-jump-link-hover-fill: #E0DDD0;
+  --markup-jump-link-text: #5E5037;
+  --spoiler-overlay-color: rgba(245, 245, 242, 0.84);
+  --spoiler-overlay-hover-color: rgba(245, 245, 242, 0.94);
 }
 
 /* =========================================
@@ -197,16 +197,16 @@
    ========================================= */
 
 :root {
-  --message-mention-bg: #403C32;
-  --message-mention-bg-hover: #50575E;
-  --message-mention-color: #C5B58C;
-  --message-reply-bg: #282C31;
-  --message-reply-color: #E3D6B8;
-  --message-timestamp-color: #D3D8DC;
-  --message-unknown-warning-color: #DDB878;
-  --message-preview-card-background: #32373D;
-  --message-preview-card-border: #41474E;
-  --message-preview-card-divider: #41474E;
+  --message-mention-bg: #EDE5D2;
+  --message-mention-bg-hover: #C2C9CD;
+  --message-mention-color: #8B7345;
+  --message-reply-bg: #E3E5E4;
+  --message-reply-color: #5E5037;
+  --message-timestamp-color: #4C5457;
+  --message-unknown-warning-color: #7A5A2A;
+  --message-preview-card-background: #D9DDDF;
+  --message-preview-card-border: #D4D8D8;
+  --message-preview-card-divider: #D4D8D8;
 }
 
 /* =========================================
@@ -214,8 +214,8 @@
    ========================================= */
 
 :root {
-  --scrollbar-thumb-bg: #606970;
-  --scrollbar-thumb-bg-hover: #C5B58C;
+  --scrollbar-thumb-bg: #8B7345;
+  --scrollbar-thumb-bg-hover: #856C3D;
   --scrollbar-track-bg: transparent;
 }
 
@@ -224,12 +224,12 @@
    ========================================= */
 
 :root {
-  --status-online: #9BC4A8;
-  --status-idle: #DDB878;
-  --status-dnd: #E49397;
-  --status-offline: #92999E;
-  --status-danger: #E49397;
-  --status-warning: #DDB878;
+  --status-online: #3B6951;
+  --status-idle: #7A5A2A;
+  --status-dnd: #97474D;
+  --status-offline: #5B6164;
+  --status-danger: #97474D;
+  --status-warning: #7A5A2A;
 }
 
 /* =========================================
@@ -237,41 +237,41 @@
    ========================================= */
 
 :root {
-  --background-primary: #17191C;
-  --background-secondary: #202328;
-  --background-secondary-alt: #282C31;
-  --background-secondary-lighter: #32373D;
-  --background-tertiary: #282C31;
-  --background-channel-header: #202328;
-  --background-header-primary: #202328;
-  --background-header-primary-hover: #50575E;
-  --background-header-secondary: #282C31;
-  --background-modifier-hover: #50575E;
-  --background-modifier-selected: #403C32;
-  --background-modifier-accent: #41474E;
-  --composer-surface-color: #17191C;
-  --bg-primary: #17191C;
-  --bg-secondary: #202328;
-  --bg-tertiary: #282C31;
-  --bg-hover: #50575E;
-  --bg-active: #606970;
-  --bg-blockquote: #282C31;
-  --bg-code: #32373D;
-  --bg-code-block: #32373D;
-  --bg-table-header: #32373D;
-  --bg-table-row-even: #282C31;
-  --bg-table-row-odd: #17191C;
-  --panel-control-bg: #32373D;
-  --panel-control-highlight: rgba(240, 233, 217, 0.06);
-  --guild-badge-surface: #202328;
-  --floating-surface-ring-color: rgba(197, 181, 140, 0.26);
-  --floating-surface-ring-color-strong: rgba(197, 181, 140, 0.46);
-  --surface-interactive-hover-bg: #50575E;
-  --surface-interactive-selected-bg: #403C32;
-  --surface-interactive-selected-color: #F0E9D9;
-  --interactive-active: #ECEDEB;
-  --interactive-muted: #666D72;
-  --invite-verified-icon-color: #E3D6B8;
+  --background-primary: #F5F5F2;
+  --background-secondary: #EBECEA;
+  --background-secondary-alt: #E3E5E4;
+  --background-secondary-lighter: #D9DDDF;
+  --background-tertiary: #E3E5E4;
+  --background-channel-header: #EBECEA;
+  --background-header-primary: #EBECEA;
+  --background-header-primary-hover: #C2C9CD;
+  --background-header-secondary: #E3E5E4;
+  --background-modifier-hover: #C2C9CD;
+  --background-modifier-selected: #EDE5D2;
+  --background-modifier-accent: #CDD2D5;
+  --composer-surface-color: #F5F5F2;
+  --bg-primary: #F5F5F2;
+  --bg-secondary: #EBECEA;
+  --bg-tertiary: #E3E5E4;
+  --bg-hover: #C2C9CD;
+  --bg-active: #B4BEC3;
+  --bg-blockquote: #E3E5E4;
+  --bg-code: #D9DDDF;
+  --bg-code-block: #D9DDDF;
+  --bg-table-header: #D9DDDF;
+  --bg-table-row-even: #E3E5E4;
+  --bg-table-row-odd: #F5F5F2;
+  --panel-control-bg: #D9DDDF;
+  --panel-control-highlight: rgba(245, 245, 242, 0.72);
+  --guild-badge-surface: #EBECEA;
+  --floating-surface-ring-color: rgba(139, 115, 69, 0.26);
+  --floating-surface-ring-color-strong: rgba(139, 115, 69, 0.46);
+  --surface-interactive-hover-bg: #C2C9CD;
+  --surface-interactive-selected-bg: #EDE5D2;
+  --surface-interactive-selected-color: #5E5037;
+  --interactive-active: #292D30;
+  --interactive-muted: #A5AAAD;
+  --invite-verified-icon-color: #5E5037;
 }
 
 /* =========================================
@@ -279,19 +279,19 @@
    ========================================= */
 
 :root {
-  --text-primary: #ECEDEB;
-  --text-primary-muted: #C4C8C9;
-  --text-secondary: #C4C8C9;
-  --text-tertiary: #99A0A4;
-  --text-tertiary-muted: #99A0A4;
-  --text-tertiary-secondary: #99A0A4;
-  --text-chat: #ECEDEB;
-  --text-chat-muted: #C4C8C9;
-  --text-link: #E3D6B8;
-  --text-warning: #DDB878;
-  --text-selection: rgba(197, 181, 140, 0.34);
-  --text-on-brand-primary: #27251F;
-  --text-on-brand-primary-light: #27251F;
-  --text-on-brand-tint: #F0E9D9;
+  --text-primary: #292D30;
+  --text-primary-muted: #4C5457;
+  --text-secondary: #4C5457;
+  --text-tertiary: #5B6164;
+  --text-tertiary-muted: #5B6164;
+  --text-tertiary-secondary: #5B6164;
+  --text-chat: #292D30;
+  --text-chat-muted: #4C5457;
+  --text-link: #5E5037;
+  --text-warning: #7A5A2A;
+  --text-selection: rgba(139, 115, 69, 0.28);
+  --text-on-brand-primary: #FFFFFF;
+  --text-on-brand-primary-light: #FFFFFF;
+  --text-on-brand-tint: #5E5037;
   --text-on-dark: #F4F4F0;
 }
